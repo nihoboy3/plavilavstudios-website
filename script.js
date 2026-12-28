@@ -1,5 +1,1 @@
-document.getElementById('year').textContent = new Date().getFullYear();
-const menu = document.querySelector('.menu');
-const nav = document.querySelector('.header nav');
-menu.addEventListener('click', () => nav.classList.toggle('open'));
-nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => nav.classList.remove('open')));
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d8e4ff"/><stop offset="1" stop-color="#6689e6"/></linearGradient></defs><circle cx="50" cy="50" r="47" fill="#101a2e" stroke="#829fe9" stroke-width="2"/><path d="M50 13 79 30v40L50 87 21 70V30z" fill="none" stroke="url(#g)" stroke-width="3"/><path d="M33 65V35h10l7 12 7-12h10v30H56V51l-6 10-6-10v14z" fill="url(#g)"/></svg>
